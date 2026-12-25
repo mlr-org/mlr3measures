@@ -21,7 +21,7 @@
 #' @export
 fomr = function(truth, response, positive, sample_weights = NULL, na_value = NaN, ...) {
   assert_binary(truth, response = response, positive = positive, na_value = na_value)
-  fomr_cm(cm(truth, response, positive, sample_weights))
+  fomr_cm(cm(truth, response, positive, sample_weights), na_value)
 }
 
 fomr_cm = function(m, na_value = NaN) {
