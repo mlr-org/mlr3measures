@@ -22,7 +22,7 @@
 #' @export
 sae = function(truth, response, sample_weights = NULL, ...) {
   assert_regr(truth, response = response)
-  sum(.ae(truth, response), sample_weights)
+  wsum(.ae(truth, response), sample_weights)
 }
 
 #' @include measures.R

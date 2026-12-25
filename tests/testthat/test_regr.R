@@ -39,6 +39,9 @@ test_that("tests from Metrics", {
 
   expect_equal(sse(c(1, 3, 2), c(2, 3, 4)), 5)
 
+  expect_equal(sae(c(1, 3, 2), c(2, 3, 4)), 3)
+  expect_equal(sae(c(1, 3, 2), c(2, 3, 4), sample_weights = c(1, 5, 2)), 5)
+
   expect_equal(mse(1:4, c(2, 3, 4, 4)), 3 / 4)
 
   expect_equal(rmse(1:4, c(1, 2, 3, 5)), sqrt(1 / 4))

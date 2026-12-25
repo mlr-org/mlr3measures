@@ -1,5 +1,7 @@
 # mlr3measures (development version)
 
+* fix: `sae()` multiplies the errors by `sample_weights` instead of adding the weights to the sum.
+
 # mlr3measures 1.3.0
 
 * feat: `auc()` gains `sample_weights` for weighted AUC.
