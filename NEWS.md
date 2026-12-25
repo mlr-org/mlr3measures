@@ -1,5 +1,7 @@
 # mlr3measures (development version)
 
+* fix: `fomr()` returns `na_value` if the measure is undefined.
+
 # mlr3measures 1.3.0
 
 * feat: `auc()` gains `sample_weights` for weighted AUC.

@@ -218,3 +218,10 @@ test_that("bbrier", {
   colnames(pm) = c("b", "a")
   expect_equal(2 * bbrier(truth, prob, "b"), mbrier(truth, pm))
 })
+
+test_that("fomr returns na_value if there are no negative predictions", {
+  truth = factor(c("a", "b"), levels = c("a", "b"))
+  response = factor(c("a", "a"), levels = c("a", "b"))
+  expect_equal(fomr(truth, response, positive = "a"), NaN)
+  expect_equal(fomr(truth, response, positive = "a", na_value = 0), 0)
+})
