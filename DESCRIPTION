@@ -56,6 +56,7 @@ Collate:
     'classif_auc.R'
     'classif_bacc.R'
     'classif_ce.R'
+    'classif_kripp_alpha.R'
     'classif_logloss.R'
     'classif_mbrier.R'
     'classif_mcc.R'

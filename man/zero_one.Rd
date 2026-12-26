@@ -57,6 +57,7 @@ Other Classification Measures:
 \code{\link[=acc]{acc()}},
 \code{\link[=bacc]{bacc()}},
 \code{\link[=ce]{ce()}},
+\code{\link[=kripp_alpha]{kripp_alpha()}},
 \code{\link[=logloss]{logloss()}},
 \code{\link[=mauc_aunu]{mauc_aunu()}},
 \code{\link[=mbrier]{mbrier()}},

@@ -82,6 +82,7 @@ In \emph{2015 International Joint Conference on Neural Networks (IJCNN)}.
 Other Classification Measures:
 \code{\link[=acc]{acc()}},
 \code{\link[=ce]{ce()}},
+\code{\link[=kripp_alpha]{kripp_alpha()}},
 \code{\link[=logloss]{logloss()}},
 \code{\link[=mauc_aunu]{mauc_aunu()}},
 \code{\link[=mbrier]{mbrier()}},
