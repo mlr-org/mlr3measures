@@ -47,6 +47,7 @@ Calculates the per-observation absolute percentage error as \deqn{
 Other Regression Measures:
 \code{\link[=ae]{ae()}},
 \code{\link[=bias]{bias()}},
+\code{\link[=ccc]{ccc()}},
 \code{\link[=ktau]{ktau()}},
 \code{\link[=linex]{linex()}},
 \code{\link[=mae]{mae()}},

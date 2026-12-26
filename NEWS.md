@@ -1,5 +1,7 @@
 # mlr3measures (development version)
 
+* feat: `ccc()` measures agreement using Lin's concordance correlation coefficient (#40).
+
 # mlr3measures 1.3.0
 
 * feat: `auc()` gains `sample_weights` for weighted AUC.

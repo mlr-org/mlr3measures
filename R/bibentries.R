@@ -40,6 +40,16 @@ bibentries = c( # nolint start
     publisher        = "IEEE",
     doi              = "10.1109/ijcnn.2015.7280767"
   ),
+  lin_1989           = bibentry("article",
+    title            = "A Concordance Correlation Coefficient to Evaluate Reproducibility",
+    author           = "L. I. Lin",
+    year             = "1989",
+    journal          = "Biometrics",
+    volume           = "45",
+    number           = "1",
+    pages            = "255--268",
+    url              = "https://pubmed.ncbi.nlm.nih.gov/2720055/"
+  ),
   matthews_1975      = bibentry("article",
     title            = "Comparison of the predicted and observed secondary structure of T4 phage lysozyme",
     author           = "Brian W. Matthews",

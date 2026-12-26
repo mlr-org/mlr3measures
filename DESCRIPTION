@@ -65,6 +65,7 @@ Collate:
     'regr_ae.R'
     'regr_ape.R'
     'regr_bias.R'
+    'regr_ccc.R'
     'regr_ktau.R'
     'regr_linex.R'
     'regr_mae.R'
