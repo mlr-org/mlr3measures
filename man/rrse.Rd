@@ -61,6 +61,7 @@ Other Regression Measures:
 \code{\link[=ae]{ae()}},
 \code{\link[=ape]{ape()}},
 \code{\link[=bias]{bias()}},
+\code{\link[=ccc]{ccc()}},
 \code{\link[=ktau]{ktau()}},
 \code{\link[=linex]{linex()}},
 \code{\link[=mae]{mae()}},
