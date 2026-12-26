@@ -1,0 +1,18 @@
+test_that("nominal alpha compares disagreement to pooled chance disagreement", {
+  f = function(x) factor(x, levels = 0:3)
+  x = f(c(0, 1, 0, 1, 2, 3))
+  y = f(c(0, 1, 2, 2, 1, 3))
+  # Pooled counts are 3, 4, 3, 2. There are 106 ordered pairs with different labels.
+  expect_equal(kripp_alpha(x, y), 1 - 66 / 106)
+  expect_equal(kripp_alpha(y, x), kripp_alpha(x, y))
+  expect_equal(kripp_alpha(x, x), 1)
+  expect_equal(kripp_alpha(f(0:1), f(1:0)), -0.5)
+  expect_equal(kripp_alpha(f(0), f(1)), 0)
+  expect_true(is.nan(kripp_alpha(f(1), f(1))))
+  expect_equal(kripp_alpha(f(1), f(1), na_value = -1), -1)
+  expect_equal(kripp_alpha(f(rep(0, 100000)), f(rep(1, 100000))), 1 / 100000 - 1)
+  expect_error(kripp_alpha(x, f(1)))
+  expect_error(kripp_alpha(x, f(rep(NA, 6))))
+  expect_error(kripp_alpha(x, factor(y, levels = 3:0)))
+  expect_error(kripp_alpha(x, y, na_value = "no"))
+})

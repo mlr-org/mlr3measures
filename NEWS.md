@@ -1,5 +1,7 @@
 # mlr3measures (development version)
 
+* feat: `kripp_alpha()` measures nominal agreement between two complete sets of labels (#18).
+
 # mlr3measures 1.3.0
 
 * feat: `auc()` gains `sample_weights` for weighted AUC.
